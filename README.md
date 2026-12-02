@@ -11,9 +11,9 @@
 </p>
 
 <p align="center">
-  <a href="../../releases/latest"><b>⬇ Download Drift 2.1</b></a> ·
+  <a href="../../releases/latest"><b>⬇ Download Drift 2.2</b></a> ·
   <a href="#features">Features</a> ·
-  <a href="#whats-new-in-21">What's new</a> ·
+  <a href="#whats-new-in-22">What's new</a> ·
   <a href="PRIVACY.md">Privacy</a> ·
   <a href="https://www.instagram.com/byte.sizedesign/">Made by @byte.sizedesign</a>
 </p>
@@ -25,6 +25,30 @@
 </p>
 
 ---
+
+## What's new in 2.2
+
+**Drift in the places you already are.** Less opening the app, more just doing the thing.
+
+- **Watch videos inside Drift.** Phone videos play in the PC's Gallery, and PC videos play on the phone
+  straight away, streamed, with seeking. No copying first.
+- **Share from Drift to any app.** PC photos and videos, received files and clipboard text have a Share button:
+  WhatsApp, Instagram, anywhere. Press and hold to pick several PC photos at once, then Share or Save.
+- **Right-click → Send to phone** on the PC. In File Explorer, right-click any file (or several) and send it
+  straight to the phone. Also under *Send to → Your phone (Drift)*. Turn it off in Settings.
+- **What the PC is playing, on your phone.** Spotify, YouTube or any player on the PC shows up on the
+  phone's lock screen and notification shade, with the cover art and play/pause/skip. Plus a home-screen widget.
+- **Quick access on the phone:** long-press the Drift icon for Trackpad, Colour picker and the PC's screen;
+  Quick Settings tiles (Lock PC, Trackpad, PC media); *Send to PC* when you select text in any app;
+  Trackpad and Lock PC buttons on Drift's notification; a *Drift* home-screen widget; and your PC in the
+  top row of the Share sheet.
+- **Quick access on the PC:** right-click the tray icon for Find my phone and Send files to phone;
+  **Ctrl+Alt+F** rings your phone (again to stop), **Ctrl+Alt+D** opens Drift; and a login code in a phone
+  notification gets a **Copy** button on the PC.
+- **Lighter on both.** The phone app is now a 4.5 MB download (was 34 MB), and the PC window frees its memory
+  a minute after you close it to the tray. Runs well on older phones and PCs.
+
+Updating? Install the new files over the old ones. Your pairing and settings stay.
 
 ## What's new in 2.1
 
@@ -50,9 +74,7 @@
 </p>
 
 **2.1.1:** the phone now finds your PC again after it gets a new network address, even on routers that
-hide devices from each other. If Drift connected once and then stopped, update both apps.
-
-Updating from 2.0? Install the new files over the old ones. Your pairing and settings stay.
+hide devices from each other.
 
 ---
 
@@ -60,8 +82,8 @@ Updating from 2.0? Install the new files over the old ones. Your pairing and set
 
 | | File | Needs |
 |---|---|---|
-| **Phone** | `Drift-2.1.1.apk` | Android 10 or newer |
-| **PC** | `Drift_2.1.1_x64-setup.exe` | Windows 10 (1809+) or Windows 11, 64-bit |
+| **Phone** | `Drift-2.2.0.apk` | Android 10 or newer |
+| **PC** | `Drift_2.2.0_x64-setup.exe` | Windows 10 (1809+) or Windows 11, 64-bit |
 
 Get both from the **[latest release](../../releases/latest)**. Both are free.
 
@@ -81,7 +103,7 @@ then click **Allow** on the PC. That's it: from now on they find each other by t
 Each release lists SHA-256 checksums in `SHA256SUMS.txt`. In PowerShell on your PC:
 
 ```powershell
-Get-FileHash .\Drift_2.1.1_x64-setup.exe -Algorithm SHA256
+Get-FileHash .\Drift_2.2.0_x64-setup.exe -Algorithm SHA256
 ```
 
 The result should match the line in `SHA256SUMS.txt`.
@@ -93,9 +115,9 @@ The result should match the line in `SHA256SUMS.txt`.
 
 ### Files, clipboard and photos
 
-- **Send files both ways.** Drag onto the PC window, or Share → Send to PC on the phone. Big files resume after a dropped connection.
+- **Send files both ways.** Drag onto the PC window or right-click → Send to phone, or Share → Send to PC on the phone. Big files resume after a dropped connection.
 - **Copy on one, paste on the other**, in about a second: text, links and images. Password-manager copies are never sent.
-- **Your phone's gallery on the PC.** Browse by album, view full size, or drag photos straight into Figma or Explorer.
+- **Your phone's gallery on the PC.** Browse by album, view full size, play videos, or drag photos straight into Figma or Explorer.
 - **Screenshots and camera to PC.** New phone screenshots, or photos you take in Drift, land in a PC folder automatically.
 - **Browse your PC's files from the phone**, read-only. Off until you turn it on.
 
@@ -118,7 +140,7 @@ The result should match the line in `SHA256SUMS.txt`.
 
 ### Control your PC from the phone
 
-- **Media remote:** play/pause, skip, volume, and what's playing.
+- **Media remote:** play/pause, skip, volume, and what's playing, also from the phone's lock screen with cover art.
 - **Trackpad and keyboard**, plus voice typing into whatever is open on the PC.
 - **Lock, sleep or shut down** the PC (the phone asks first). **Wake it** from sleep on your home network.
 - **Open PC apps**, or a one-tap set like "Work mode" (Figma + Chrome + Spotify). Only apps you approve on the PC can be opened.

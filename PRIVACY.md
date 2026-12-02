@@ -20,6 +20,8 @@ it was tested before release.
 | Phone notifications | To show them on the PC | Only to your PC, and only from apps you choose |
 | Call state (ringing / in a call / idle) | To pause PC music during calls | Only to your PC. Drift never sees who's calling |
 | Your PC's screen | When you choose "See your PC's screen" | Only to your phone, never recorded. No sound is ever sent |
+| What the PC is playing (title, artist, cover) | PC media on the phone's lock screen | Only to your phone, while it's connected. Turn it off in phone Settings |
+| Login codes in phone notifications | A "Copy" button on the PC's notification | Only on your PC, inside that notification. Never stored or logged |
 
 Drift does **not** read your contacts, call log, SMS, location, accounts or advertising ID.
 
@@ -88,6 +90,21 @@ and when it was picked). Nothing else is shared, and nothing leaves your two dev
   reached at its known addresses, stays inside your own Wi-Fi, sends no data, and slows down to once
   every 10 minutes while your PC is off. It connects only to the PC whose certificate matches your
   pairing.
+
+### Checked again for v2.2
+
+- **Sharing out uses Android's own share sheet.** Drift hands a temporary copy to the app you pick; it is
+  cleared the next time you share, and nothing is shared until you choose an app.
+- **Right-click → Send to phone** adds one entry for your Windows account only (no admin), and the
+  uninstaller removes it. It can be turned off in Settings.
+- **Keyboard shortcuts** (Ctrl+Alt+F, Ctrl+Alt+D) never read other keys you type; if another app already
+  uses them, Drift leaves them alone. They can be turned off in Settings.
+- **Login codes:** only digits in a notification that talks about a code; prices, card and phone numbers are
+  skipped. The code is copied only when you click the button, and the PC's toast stays silent.
+- **PC media on the phone** sends only what Windows already shows in its own media controls, and only while
+  the phone is connected and has it turned on. No audio is ever sent.
+- **Text selected in another app** with *Send to PC* goes to the PC's clipboard (or opens there, if it's a
+  link); the phone's own clipboard is left as it was.
 
 ## Questions or a security problem?
 
